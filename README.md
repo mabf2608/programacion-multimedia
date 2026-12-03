@@ -21,15 +21,15 @@ El objetivo es recopilar los conocimientos adquiridos durante el curso, organiza
 
 ## 📊 Progreso de los ejercicios
 
-**52 de 76 ejercicios completados — 68,4 %**
+**55 de 76 ejercicios completados — 72,4 %**
 
 | Relación | Contenido | Completados | Estado |
 |:---|:---|:---:|:---:|
 | I | Ejercicios iniciales | 20/20 | ✅ |
 | II | Ejercicios con funciones | 20/20 | ✅ |
-| III | Ejercicios con funciones - 2.ª parte | 12/20 | 🟡 |
+| III | Ejercicios con funciones - 2.ª parte | 15/20 | 🟡 |
 | IV | Ejercicios con clases y POO | 0/16 | ⬜ |
-| **Total** | **76 ejercicios** | **52/76** | **En progreso** |
+| **Total** | **76 ejercicios** | **55/76** | **En progreso** |
 
 **Leyenda:** ✅ Completado | 🟡 En progreso | ⬜ Pendiente
 
@@ -111,7 +111,7 @@ Introducción a las funciones en Dart, parámetros, valores de retorno, modulari
 
 ---
 
-### Relación III: Ejercicios con funciones - 2.ª parte (12/20) 🟡
+### Relación III: Ejercicios con funciones - 2.ª parte (15/20) 🟡
 
 Profundización en el tratamiento de cadenas, expresiones regulares, validación de datos, funciones y pruebas unitarias.
 
@@ -129,9 +129,9 @@ Profundización en el tratamiento de cadenas, expresiones regulares, validación
 | 10 | Validación de correos electrónicos mediante expresiones regulares | ✅ |
 | 11 | Validación del DNI español y cálculo de su letra | ✅ |
 | 12 | Creación e importación de la librería `validaciones.dart` | ✅ |
-| 13 | Menú interactivo para gestionar listas (`List`) | ⬜ |
-| 14 | Menú interactivo para gestionar mapas (`Map`) | ⬜ |
-| 15 | Análisis y construcción de direcciones URI mediante `Uri` | ⬜ |
+| 13 | Menú interactivo para gestionar listas (`List`) | ✅ |
+| 14 | Menú interactivo para gestionar mapas (`Map`) | ✅ |
+| 15 | Análisis y construcción de direcciones URI mediante `Uri` | ✅ |
 | 16 | Proyecto Dart de consola y manejo avanzado de fechas con `intl` | ⬜ |
 | 17 | Proyecto `proyecto_testing` y pruebas unitarias con `test` y `expect` | ⬜ |
 | 18 | Agrupación de pruebas unitarias con `group()` para colores RGB | ⬜ |
@@ -185,8 +185,8 @@ Introducción a la programación orientada a objetos en Dart, encapsulación, co
 - Constantes mediante `const` y `final`.
 - Sound Null Safety y variables nullable.
 - Operadores aritméticos, lógicos y de comparación.
-- Condicionales y estructuras de control.
-- Bucles `for` y `while`.
+- Condicionales y estructuras de control (`if-else` y `switch`).
+- Bucles `for`, `for-in` y `while`.
 - Colecciones `List`, `Map` y `Set`.
 - Records y enumeraciones.
 - Funciones y parámetros (opcionales, por defecto y nullable).
@@ -207,11 +207,22 @@ Introducción a la programación orientada a objetos en Dart, encapsulación, co
 - Extracción de subcadenas mediante `substring()` y acceso a caracteres mediante índices.
 - Evaluación en cortocircuito mediante operadores lógicos.
 - Modularización y reutilización de funciones de validación mediante la librería `validaciones.dart` e importaciones selectivas con `show`.
+- Creación de menús interactivos mediante `while` y `switch`.
+- Gestión de listas mediante `add()`, `contains()`, `indexOf()`, `removeAt()` e `isEmpty`.
+- Gestión de mapas mediante `containsKey()`, `putIfAbsent()`, `remove()` e `isEmpty`.
+- Recorrido de mapas mediante `entries` y acceso a sus claves y valores mediante `key` y `value`.
+- Control de elementos duplicados en listas y claves duplicadas en mapas.
+- Validación y normalización de entradas mediante funciones reutilizables.
+- Propagación y gestión centralizada de excepciones.
+- Introducción a las funciones anónimas de tipo flecha (`() =>`) mediante `putIfAbsent()`.
+- Decodificación, análisis y construcción de URI mediante `Uri.decodeFull()`, `Uri.parse()` y el constructor `Uri()`.
+- Extracción de los componentes de una URI: `scheme`, `host`, `path`, `fragment`, `origin` y `queryParameters`.
+- Experimentación con diferentes esquemas de URI: HTTPS, FTP, MAILTO y FILE.
 
 ### Dart — Próximos contenidos ⬜
 
-- Menús interactivos para gestionar colecciones.
-- Manejo de URI y fechas con `intl`.
+- Creación y configuración de proyectos Dart.
+- Manejo avanzado de fechas y horas mediante `DateTime` e `intl`.
 - Funciones anónimas, funciones flecha y funciones de orden superior.
 - Programación orientada a objetos.
 - Herencia, abstracción y composición.
