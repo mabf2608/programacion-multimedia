@@ -21,15 +21,15 @@ El objetivo es recopilar los conocimientos adquiridos durante el curso, organiza
 
 ## 📊 Progreso de los ejercicios
 
-**55 de 76 ejercicios completados — 72,4 %**
+**57 de 76 ejercicios completados — 75 %**
 
 | Relación | Contenido | Completados | Estado |
 |:---|:---|:---:|:---:|
 | I | Ejercicios iniciales | 20/20 | ✅ |
 | II | Ejercicios con funciones | 20/20 | ✅ |
-| III | Ejercicios con funciones - 2.ª parte | 15/20 | 🟡 |
+| III | Ejercicios con funciones - 2.ª parte | 17/20 | 🟡 |
 | IV | Ejercicios con clases y POO | 0/16 | ⬜ |
-| **Total** | **76 ejercicios** | **55/76** | **En progreso** |
+| **Total** | **76 ejercicios** | **57/76** | **En progreso** |
 
 **Leyenda:** ✅ Completado | 🟡 En progreso | ⬜ Pendiente
 
@@ -111,7 +111,7 @@ Introducción a las funciones en Dart, parámetros, valores de retorno, modulari
 
 ---
 
-### Relación III: Ejercicios con funciones - 2.ª parte (15/20) 🟡
+### Relación III: Ejercicios con funciones - 2.ª parte (17/20) 🟡
 
 Profundización en el tratamiento de cadenas, expresiones regulares, validación de datos, funciones y pruebas unitarias.
 
@@ -132,8 +132,8 @@ Profundización en el tratamiento de cadenas, expresiones regulares, validación
 | 13 | Menú interactivo para gestionar listas (`List`) | ✅ |
 | 14 | Menú interactivo para gestionar mapas (`Map`) | ✅ |
 | 15 | Análisis y construcción de direcciones URI mediante `Uri` | ✅ |
-| 16 | Proyecto Dart de consola y manejo avanzado de fechas con `intl` | ⬜ |
-| 17 | Proyecto `proyecto_testing` y pruebas unitarias con `test` y `expect` | ⬜ |
+| 16 | Proyecto Dart de consola y manejo avanzado de fechas con `intl` | ✅ |
+| 17 | Proyecto `proyecto_testing` y pruebas unitarias con `test` y `expect` | ✅ |
 | 18 | Agrupación de pruebas unitarias con `group()` para colores RGB | ⬜ |
 | 19 | Pruebas unitarias para las funciones de validación | ⬜ |
 | 20 | Funciones anónimas, funciones flecha (`=>`) y funciones de orden superior | ⬜ |
@@ -218,15 +218,20 @@ Introducción a la programación orientada a objetos en Dart, encapsulación, co
 - Decodificación, análisis y construcción de URI mediante `Uri.decodeFull()`, `Uri.parse()` y el constructor `Uri()`.
 - Extracción de los componentes de una URI: `scheme`, `host`, `path`, `fragment`, `origin` y `queryParameters`.
 - Experimentación con diferentes esquemas de URI: HTTPS, FTP, MAILTO y FILE.
+- Creación y configuración de proyectos Dart de consola.
+- Manejo avanzado de fechas y horas mediante `DateTime`.
+- Formateo de fechas mediante el paquete `intl`.
+- Introducción a las pruebas unitarias mediante el paquete `test`.
+- Creación de pruebas unitarias mediante `test()` y comprobación de resultados mediante `expect()`.
 
 ### Dart — Próximos contenidos ⬜
 
-- Creación y configuración de proyectos Dart.
-- Manejo avanzado de fechas y horas mediante `DateTime` e `intl`.
+- Agrupación de pruebas unitarias mediante `group()`.
+- Pruebas unitarias para las funciones de validación.
 - Funciones anónimas, funciones flecha y funciones de orden superior.
 - Programación orientada a objetos.
 - Herencia, abstracción y composición.
-- Pruebas unitarias.
+- Pruebas unitarias aplicadas a la programación orientada a objetos.
 
 ### Flutter — Próximos contenidos ⬜
 
