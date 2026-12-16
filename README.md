@@ -21,15 +21,15 @@ El objetivo es recopilar los conocimientos adquiridos durante el curso, organiza
 
 ## 📊 Progreso de los ejercicios
 
-**57 de 76 ejercicios completados — 75 %**
+**60 de 76 ejercicios completados — 78,9 %**
 
 | Relación | Contenido | Completados | Estado |
 |:---|:---|:---:|:---:|
 | I | Ejercicios iniciales | 20/20 | ✅ |
 | II | Ejercicios con funciones | 20/20 | ✅ |
-| III | Ejercicios con funciones - 2.ª parte | 17/20 | 🟡 |
+| III | Ejercicios con funciones - 2.ª parte | 20/20 | ✅ |
 | IV | Ejercicios con clases y POO | 0/16 | ⬜ |
-| **Total** | **76 ejercicios** | **57/76** | **En progreso** |
+| **Total** | **76 ejercicios** | **60/76** | **En progreso** |
 
 **Leyenda:** ✅ Completado | 🟡 En progreso | ⬜ Pendiente
 
@@ -111,7 +111,7 @@ Introducción a las funciones en Dart, parámetros, valores de retorno, modulari
 
 ---
 
-### Relación III: Ejercicios con funciones - 2.ª parte (17/20) 🟡
+### Relación III: Ejercicios con funciones - 2.ª parte (20/20) ✅
 
 Profundización en el tratamiento de cadenas, expresiones regulares, validación de datos, funciones y pruebas unitarias.
 
@@ -132,11 +132,11 @@ Profundización en el tratamiento de cadenas, expresiones regulares, validación
 | 13 | Menú interactivo para gestionar listas (`List`) | ✅ |
 | 14 | Menú interactivo para gestionar mapas (`Map`) | ✅ |
 | 15 | Análisis y construcción de direcciones URI mediante `Uri` | ✅ |
-| 16 | Proyecto Dart de consola y manejo avanzado de fechas con `intl` | ✅ |
+| 16 | Proyecto Dart de consola `ejercicio16` y manejo avanzado de fechas con `intl` | ✅ |
 | 17 | Proyecto `proyecto_testing` y pruebas unitarias con `test` y `expect` | ✅ |
-| 18 | Agrupación de pruebas unitarias con `group()` para colores RGB | ⬜ |
-| 19 | Pruebas unitarias para las funciones de validación | ⬜ |
-| 20 | Funciones anónimas, funciones flecha (`=>`) y funciones de orden superior | ⬜ |
+| 18 | Agrupación de pruebas unitarias con `group()` para colores RGB | ✅ |
+| 19 | Batería de 52 pruebas unitarias de validación RGB, URL, Email y DNI en el proyecto `ejercicios18_19` | ✅ |
+| 20 | Funciones anónimas, funciones flecha (`=>`) y funciones de orden superior | ✅ |
 
 ---
 
@@ -223,14 +223,26 @@ Introducción a la programación orientada a objetos en Dart, encapsulación, co
 - Formateo de fechas mediante el paquete `intl`.
 - Introducción a las pruebas unitarias mediante el paquete `test`.
 - Creación de pruebas unitarias mediante `test()` y comprobación de resultados mediante `expect()`.
+- Agrupación de pruebas unitarias relacionadas mediante `group()`.
+- Diseño de baterías de pruebas unitarias con casos positivos y negativos.
+- Implementación de 52 pruebas unitarias para las funciones de validación RGB, URL, Email y DNI.
+- Interpretación de resultados de pruebas unitarias e identificación de limitaciones en las funciones de validación.
+- Funciones anónimas asignadas a variables.
+- Funciones anónimas como argumentos de funciones de orden superior.
+- Funciones flecha mediante la sintaxis `=>`.
+- Paso de funciones como argumentos y declaración de parámetros mediante `Function`.
+- Transformación de colecciones mediante `map()` y conversión de `Iterable` a `List` mediante `toList()`.
+- Reutilización y combinación de funciones anónimas y funciones de orden superior.
 
 ### Dart — Próximos contenidos ⬜
 
-- Agrupación de pruebas unitarias mediante `group()`.
-- Pruebas unitarias para las funciones de validación.
-- Funciones anónimas, funciones flecha y funciones de orden superior.
 - Programación orientada a objetos.
+- Clases, objetos, atributos y métodos.
+- Constructores, getters y setters.
+- Encapsulación.
 - Herencia, abstracción y composición.
+- Interfaces y mixins.
+- Sobrescritura de métodos.
 - Pruebas unitarias aplicadas a la programación orientada a objetos.
 
 ### Flutter — Próximos contenidos ⬜
@@ -253,6 +265,8 @@ Introducción a la programación orientada a objetos en Dart, encapsulación, co
 - [DartPad — Editor online de Dart](https://dartpad.dev/)
 - [Dart API Reference](https://api.dart.dev/)
 - [Dart — Sound Null Safety](https://dart.dev/null-safety)
+- [Dart Test — A Complete Guide to Unit Testing in Dart](https://www.dhiwise.com/post/dart-test-a-complete-guide-to-unit-testing-in-dart)
+- [Useful List Methods in Dart — Flutter Community](https://medium.com/flutter-community/useful-list-methods-in-dart-6e173cac803d)
 
 ---
 
