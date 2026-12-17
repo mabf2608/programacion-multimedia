@@ -19,17 +19,51 @@ Contiene ejercicios prácticos, apuntes y material teórico sobre programación 
 
 El objetivo es recopilar los conocimientos adquiridos durante el curso, organizar las actividades y llevar un seguimiento de los ejercicios realizados.
 
+---
+
+## 📂 Estructura del repositorio
+
+```text
+flutter-gs/
+├── 1 Ejercicios iniciales/
+├── 2 Ejercicios funciones 1/
+├── 3 Ejercicios funciones 2/
+│   ├── ejercicio16/
+│   ├── ejercicio17/
+│   ├── ejercicios18_19/
+│   ├── validaciones.dart
+│   └── ...
+├── 4 Ejercicios clases/
+│   ├── common.dart
+│   └── ...
+├── Examen Trimestre 1/
+├── Temario/
+├── .gitignore
+└── README.md
+```
+
+| Directorio | Contenido |
+|:---|:---|
+| `1 Ejercicios iniciales/` | Fundamentos del lenguaje Dart. |
+| `2 Ejercicios funciones 1/` | Funciones, modularización y recursividad. |
+| `3 Ejercicios funciones 2/` | Cadenas, expresiones regulares, colecciones y pruebas unitarias. |
+| `4 Ejercicios clases/` | Clases y programación orientada a objetos. |
+| `Examen Trimestre 1/` | Enunciado, soluciones y entrega del primer examen. |
+| `Temario/` | Documentación y material teórico del módulo. |
+
+---
+
 ## 📊 Progreso de los ejercicios
 
-**60 de 76 ejercicios completados — 78,9 %**
+**64 de 76 ejercicios completados — 84,2 %**
 
 | Relación | Contenido | Completados | Estado |
 |:---|:---|:---:|:---:|
 | I | Ejercicios iniciales | 20/20 | ✅ |
 | II | Ejercicios con funciones | 20/20 | ✅ |
 | III | Ejercicios con funciones - 2.ª parte | 20/20 | ✅ |
-| IV | Ejercicios con clases y POO | 0/16 | ⬜ |
-| **Total** | **76 ejercicios** | **60/76** | **En progreso** |
+| IV | Ejercicios con clases y POO | 4/16 | 🟡 |
+| **Total** | **76 ejercicios** | **64/76** | **En progreso** |
 
 **Leyenda:** ✅ Completado | 🟡 En progreso | ⬜ Pendiente
 
@@ -140,17 +174,17 @@ Profundización en el tratamiento de cadenas, expresiones regulares, validación
 
 ---
 
-### Relación IV: Ejercicios con clases y POO (0/16) ⬜
+### Relación IV: Ejercicios con clases y POO (4/16) 🟡
 
 Introducción a la programación orientada a objetos en Dart, encapsulación, composición, herencia, abstracción y pruebas unitarias.
 
 | Nº | Ejercicio | Estado |
 |:---:|:---|:---:|
-| 01 | Clase `Persona`: constructores y sobrescritura de `toString()` | ⬜ |
-| 02 | Métodos y getters en la clase `Restaurant` | ⬜ |
-| 03 | Clase `BanderaFranjas` y comparación de colecciones | ⬜ |
-| 04 | Clase `Punto` en un espacio tridimensional y métodos de traslación | ⬜ |
-| 05 | Clase `Vector` mediante composición de objetos `Punto` | ⬜ |
+| 01 | Clase `Persona`: constructores y sobrescritura de `toString()` | ✅ |
+| 02 | Clase `Restaurant`: gestión de valoraciones y cálculo de la media | ✅ |
+| 03 | Clase `BanderaFranjas` y comparación de listas mediante `listEquals()` | ✅ |
+| 04 | Clase `Punto` en un espacio tridimensional y métodos de traslación | ✅ |
+| 05 | Clase `Vector` mediante composición de objetos `Punto` | 🟡 |
 | 06 | Refactorización de `Vector` para reutilizar la clase `Punto` | ⬜ |
 | 07 | Herencia y clases abstractas: `Figura`, `Cuadrado`, `Circulo` y `Triangulo` | ⬜ |
 | 08 | Clase `CuentaBancaria` y operaciones básicas | ⬜ |
@@ -234,15 +268,36 @@ Introducción a la programación orientada a objetos en Dart, encapsulación, co
 - Transformación de colecciones mediante `map()` y conversión de `Iterable` a `List` mediante `toList()`.
 - Reutilización y combinación de funciones anónimas y funciones de orden superior.
 
+### Dart — Programación orientada a objetos 🟡
+
+- Declaración de clases, atributos y métodos.
+- Creación de constructores e instanciación de objetos.
+- Acceso a atributos y métodos de instancia mediante `this`.
+- Atributos nullable dentro de clases.
+- Constructores constantes mediante `const`.
+- Constructores con parámetros nombrados obligatorios mediante `required`.
+- Declaración de atributos mediante `final`.
+- Sobrescritura de métodos mediante `@override`.
+- Personalización de la representación de objetos mediante `toString()`.
+- Gestión de colecciones como atributos de una clase.
+- Métodos para añadir elementos mediante `add()` y `addAll()`.
+- Comparación de objetos mediante sus atributos.
+- Comparación de listas por contenido mediante una función genérica `listEquals<T>()`.
+- Comparación de identidad mediante `identical()`.
+- Creación y reutilización de funciones comunes mediante la librería `common.dart`.
+- Inversión del orden de colecciones mediante `reversed.toList()`.
+- Representación de puntos tridimensionales y traslación de coordenadas.
+- Introducción a la composición de objetos mediante las clases `Punto` y `Vector`.
+
 ### Dart — Próximos contenidos ⬜
 
-- Programación orientada a objetos.
-- Clases, objetos, atributos y métodos.
-- Constructores, getters y setters.
+- Getters y setters.
 - Encapsulación.
-- Herencia, abstracción y composición.
+- Composición de objetos y operaciones con vectores.
+- Herencia y abstracción.
 - Interfaces y mixins.
-- Sobrescritura de métodos.
+- Polimorfismo.
+- Comparación de objetos mediante `Comparable<T>`.
 - Pruebas unitarias aplicadas a la programación orientada a objetos.
 
 ### Flutter — Próximos contenidos ⬜
