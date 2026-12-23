@@ -11,222 +11,274 @@ void main() {
   //Test validacionRGB()
   group('Validaciones RGB', () {
     test('Color válido en mayúsculas', () {
-      expect(validacionRGB('#FF0000'), true);
+      String rgb = '#FF0000';
+      expect(validacionRGB(rgb), true);
     });
 
     test('Color válido en minúsculas', () {
-      expect(validacionRGB('#ff0000'), true);
+      String rgb = '#ff0000';
+      expect(validacionRGB(rgb), true);
     });
 
     test('Color válido combinando mayúsculas y minúsculas', () {
-      expect(validacionRGB('#Ff00Aa'), true);
+      String rgb = '#Ff00Aa';
+      expect(validacionRGB(rgb), true);
     });
 
     test('Color válido de tres dígitos', () {
-      expect(validacionRGB('#F0A'), true);
+      String rgb = '#F0A';
+      expect(validacionRGB(rgb), true);
     });
 
     test('Color no válido de dos dígitos', () {
-      expect(validacionRGB('#FA'), false);
+      String rgb = '#FA';
+      expect(validacionRGB(rgb), false);
     });
 
     test('Color no válido de cuatro dígitos', () {
-      expect(validacionRGB('#F0AB'), false);
+      String rgb = '#F0AB';
+      expect(validacionRGB(rgb), false);
     });
 
     test('Color no válido sin #', () {
-      expect(validacionRGB('FF0000'), false);
+      String rgb = 'FF0000';
+      expect(validacionRGB(rgb), false);
     });
 
     test('Color no válido con más de 6 dígitos', () {
-      expect(validacionRGB('#1234567'), false);
+      String rgb = '#1234567';
+      expect(validacionRGB(rgb), false);
     });
 
     test('Color no válido con menos de 6 dígitos', () {
-      expect(validacionRGB('#12345'), false);
+      String rgb = '#12345';
+      expect(validacionRGB(rgb), false);
     });
 
     test('Color no válido con letras no hexadecimales', () {
-      expect(validacionRGB('#GH1234'), false);
+      String rgb = '#GH1234';
+      expect(validacionRGB(rgb), false);
     });
 
     test('Color no válido con caracteres especiales', () {
-      expect(validacionRGB('#12@456'), false);
+      String rgb = '#12@456';
+      expect(validacionRGB(rgb), false);
     });
   });
 
   //Tests validacionURL()
   group('Validaciones URL', () {
     test('URL válida con HTTPS', () {
-      expect(validacionURL('https://www.google.com'), true);
+      String url = 'https://www.google.com';
+      expect(validacionURL(url), true);
     });
 
     test('URL válida con HTTP', () {
-      expect(validacionURL('http://www.google.com'), true);
+      String url = 'http://www.google.com';
+      expect(validacionURL(url), true);
     });
 
     test('URL válida sin www', () {
-      expect(validacionURL('https://github.com'), true);
+      String url = 'https://github.com';
+      expect(validacionURL(url), true);
     });
 
     test('URL válida con ruta', () {
-      expect(validacionURL('https://github.com/mabf2608'), true);
+      String url = 'https://github.com/mabf2608';
+      expect(validacionURL(url), true);
     });
 
     test('URL válida con parámetros', () {
-      expect(validacionURL('https://www.google.com/search?q=dart'), true);
+      String url = 'https://www.google.com/search?q=dart';
+      expect(validacionURL(url), true);
     });
 
     test('URL válida con fragmento', () {
-      expect(validacionURL('https://dart.dev/#overview'), true);
+      String url = 'https://dart.dev/#overview';
+      expect(validacionURL(url), true);
     });
 
     //Error: La función debería tener en cuenta esto para que devuelva false
     test('URL sin extensión', () {
-      expect(validacionURL('https://www.google'), true);
+      String url = 'https://www.google';
+      expect(validacionURL(url), true);
     });
 
     test('Cadena vacía', () {
-      expect(validacionURL(''), false);
+      String url = '';
+      expect(validacionURL(url), false);
     });
 
     test('URL sin extensión y sin www', () {
-      expect(validacionURL('https://google'), false);
+      String url = 'https://google';
+      expect(validacionURL(url), false);
     });
 
     test('URL sin protocolo', () {
-      expect(validacionURL('www.google.com'), false);
+      String url = 'www.google.com';
+      expect(validacionURL(url), false);
     });
 
     test('URL con protocolo no contemplado', () {
-      expect(validacionURL('ftp://ftp.gnu.org'), false);
+      String url = 'ftp://ftp.gnu.org';
+      expect(validacionURL(url), false);
     });
 
     test('URL sin dominio', () {
-      expect(validacionURL('https://.com'), false);
+      String url = 'https://.com';
+      expect(validacionURL(url), false);
     });
 
     test('URL con espacios', () {
-      expect(validacionURL('https://www.go ogle.com'), false);
+      String url = 'https://www.go ogle.com';
+      expect(validacionURL(url), false);
     });
   });
 
   //Tests validacionEmail()
   group('Validaciones Email', () {
     test('Email válido', () {
-      expect(validacionEmail('usuario@gmail.com'), true);
+      String email = 'usuario@gmail.com';
+      expect(validacionEmail(email), true);
     });
 
     test('Email con mayúsculas', () {
-      expect(validacionEmail('Usuario@GMAIL.COM'), true);
+      String email = 'Usuario@GMAIL.COM';
+      expect(validacionEmail(email), true);
     });
 
     test('Email con números', () {
-      expect(validacionEmail('usuario123@gmail.com'), true);
+      String email = 'usuario123@gmail.com';
+      expect(validacionEmail(email), true);
     });
 
     test('Email con punto', () {
-      expect(validacionEmail('nombre.apellido@gmail.com'), true);
+      String email = 'nombre.apellido@gmail.com';
+      expect(validacionEmail(email), true);
     });
 
     test('Email con guion bajo', () {
-      expect(validacionEmail('nombre_apellido@gmail.com'), true);
+      String email = 'nombre_apellido@gmail.com';
+      expect(validacionEmail(email), true);
     });
 
     test('Email con símbolo +', () {
-      expect(validacionEmail('usuario+trabajo@gmail.com'), true);
+      String email = 'usuario+trabajo@gmail.com';
+      expect(validacionEmail(email), true);
     });
 
     test('Email con guion', () {
-      expect(validacionEmail('nombre-apellido@gmail.com'), true);
+      String email = 'nombre-apellido@gmail.com';
+      expect(validacionEmail(email), true);
     });
 
     test('Email sin arroba', () {
-      expect(validacionEmail('usuariogmail.com'), false);
+      String email = 'usuariogmail.com';
+      expect(validacionEmail(email), false);
     });
 
     test('Email sin nombre de usuario', () {
-      expect(validacionEmail('@gmail.com'), false);
+      String email = '@gmail.com';
+      expect(validacionEmail(email), false);
     });
 
     test('Email sin dominio', () {
-      expect(validacionEmail('usuario@.com'), false);
+      String email = 'usuario@.com';
+      expect(validacionEmail(email), false);
     });
 
     test('Email sin extensión', () {
-      expect(validacionEmail('usuario@gmail'), false);
+      String email = 'usuario@gmail';
+      expect(validacionEmail(email), false);
     });
 
     test('Email con extensión de un carácter', () {
-      expect(validacionEmail('usuario@gmail.c'), false);
+      String email = 'usuario@gmail.c';
+      expect(validacionEmail(email), false);
     });
 
     test('Email con extensión numérica', () {
-      expect(validacionEmail('usuario@gmail.123'), false);
+      String email = 'usuario@gmail.123';
+      expect(validacionEmail(email), false);
     });
 
     test('Email con espacios', () {
-      expect(validacionEmail('us uario@gmail.com'), false);
+      String email = 'us uario@gmail.com';
+      expect(validacionEmail(email), false);
     });
 
     test('Email con caracteres no permitidos', () {
-      expect(validacionEmail('usuario#@gmail.com'), false);
+      String email = 'usuario#@gmail.com';
+      expect(validacionEmail(email), false);
     });
 
     test('Cadena vacía', () {
-      expect(validacionEmail(''), false);
+      String email = '';
+      expect(validacionEmail(email), false);
     });
   });
 
   //Tests validacionDNI()
   group('Validaciones DNI', () {
     test('DNI válido', () {
-      expect(validacionDNI('12345678Z'), true);
+      String dni = '12345678Z';
+      expect(validacionDNI(dni), true);
     });
 
     //Error: La función debería tener en cuenta esto para que devuelva false
     test('DNI con letra de control incorrecta', () {
-      expect(validacionDNI('12345678A'), true);
+      String dni = '12345678A';
+      expect(validacionDNI(dni), true);
     });
 
     test('DNI con menos de 8 números', () {
-      expect(validacionDNI('1234567Z'), false);
+      String dni = '1234567Z';
+      expect(validacionDNI(dni), false);
     });
 
     test('DNI con más de 8 números', () {
-      expect(validacionDNI('123456789Z'), false);
+      String dni = '123456789Z';
+      expect(validacionDNI(dni), false);
     });
 
     test('DNI sin letra', () {
-      expect(validacionDNI('12345678'), false);
+      String dni = '12345678';
+      expect(validacionDNI(dni), false);
     });
 
     test('DNI con dos letras', () {
-      expect(validacionDNI('12345678ZA'), false);
+      String dni = '12345678ZA';
+      expect(validacionDNI(dni), false);
     });
 
     test('DNI con letra no permitida', () {
-      expect(validacionDNI('12345678I'), false);
+      String dni = '12345678I';
+      expect(validacionDNI(dni), false);
     });
 
     test('DNI con letra minúscula', () {
-      expect(validacionDNI('12345678z'), false);
+      String dni = '12345678z';
+      expect(validacionDNI(dni), false);
     });
 
     test('DNI con letras en la parte numérica ', () {
-      expect(validacionDNI('123A5678Z'), false);
+      String dni = '123A5678Z';
+      expect(validacionDNI(dni), false);
     });
 
     test('DNI con caracteres especiales', () {
-      expect(validacionDNI('1234@678Z'), false);
+      String dni = '1234@678Z';
+      expect(validacionDNI(dni), false);
     });
 
     test('DNI con espacios', () {
-      expect(validacionDNI('12345678 Z'), false);
+      String dni = '12345678 Z';
+      expect(validacionDNI(dni), false);
     });
 
     test('Cadena vacía', () {
-      expect(validacionDNI(''), false);
+      String dni = '';
+      expect(validacionDNI(dni), false);
     });
   });
 }
